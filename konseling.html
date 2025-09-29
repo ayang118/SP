@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Konseling</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Layanan Konseling Siswa</h1>
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="konseling.html" class="active">Konseling</a>
+    <a href="about.html">Tentang</a>
+    <a href="contact.html">Kontak</a>
+  </nav>
+</header>
+
+<section class="fade-in">
+  <h2>Form Konseling</h2>
+  <form id="formKonseling">
+    <input type="text" id="nama" placeholder="Nama Lengkap" required>
+    <input type="text" id="kelas" placeholder="Kelas" required>
+    <textarea id="keluhan" placeholder="Tuliskan keluhan Anda" rows="5" required></textarea>
+    <button type="submit">Kirim</button>
+  </form>
+  <div id="hasil"></div>
+</section>
+
+<footer>
+  <p>&copy; 2025 Layanan Konseling SMK Muhammadiyah. Semua Hak Dilindungi.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
